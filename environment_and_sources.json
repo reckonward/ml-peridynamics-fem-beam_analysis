@@ -1,0 +1,24 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pyamg": "5.4.1",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3",
+    "scikit-learn": "1.8.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "hashes": {
+    "online.py": "3857f5a7cf17ad759543d41420ccacefe04df39460b1954905f11793d9c210ef",
+    "study.py": "80a62cac2c5b930f984468b6905e7d2662973db286f9a3eef9e4b08ffb0349f1",
+    "projection.py": "5ac0e39fd4f63672c409c955a175bcfb2f26c1ddd4b2135e5d7de7b44950f478",
+    "ML/deploy/tree3.joblib": "f4143571d9280a4ad8e8c03a6f0232e9cebba949fa462246d08c231602df26b9",
+    "ML/deploy/rules.json": "2599c78f292f5f9a937da7e507efe73acd91986043379b3ef5eb71e30bd1bcb5",
+    "timing/protocol.json": "0298b335eea209782a7d8ebe73455295147cdbc53e01e5df5344ef0362690cf0",
+    "final/policy_results.csv": "fc7955fc790519b49a798c407c05b41dfcc7335452221ecbf43dd5a31c38bc13"
+  },
+  "driver_sha256": "6dae04f06eade03a98f06f704b73b463857764d7fea41d7e1ccd1343f2762bfb"
+}
